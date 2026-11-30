@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fff5f8;
+}
+nav {
+    background-color: #f8bbd0;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+nav a {
+    color: #6d1b3d;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+.derecha {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #6d1b3d;
+}
+.derecha form {
+    margin: 0;
+}
+.contenido {
+    padding: 20px;
+}
+h1, h2, h3 {
+    color: #ad1457;
+}
+.tarjeta {
+    background-color: white;
+    border: 1px solid #f48fb1;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 400px;
+    margin: 20px auto;
+}
+.tarjeta input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #f48fb1;
+    border-radius: 6px;
+}
+.tarjeta label {
+    display: block;
+    margin-top: 10px;
+    color: #6d1b3d;
+}
+.boton {
+    background-color: #ec407a;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.boton:hover {
+    background-color: #d81b60;
+}
+.tarjeta .boton {
+    width: 100%;
+    margin-top: 15px;
+}

@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi sistema</title>
+    <link rel="stylesheet" href="{% static 'app1/estilos.css' %}">
+</head>
+<body>
+    <nav>
+        <a href="{% url 'inicio' %}">Inicio</a>
+        <a href="{% url 'perfil' %}">Perfil</a>
+        <a href="{% url 'panel' %}">Panel</a>
+        <div class="derecha">
+            {% if user.is_authenticated %}
+                <span>Hola, {{ user.username }}</span>
+                <form action="{% url 'logout' %}" method="post">
+                    {% csrf_token %}
+                    <button type="submit" class="boton">Cerrar sesión</button>
+                </form>
+            {% else %}
+                <a href="{% url 'login' %}">Iniciar sesión</a>
+                <a href="{% url 'registro' %}">Registro</a>
+            {% endif %}
+        </div>
+    </nav>
+    <div class="contenido">
+        {% block contenido %}
+        {% endblock %}
+    </div>
+</body>
+</html>

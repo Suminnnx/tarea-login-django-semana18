@@ -12,6 +12,7 @@ Sistema hecho en Django con login de usuarios. La página principal se puede ver
 
 ## Cómo correrlo
 
+```
 git clone https://github.com/Suminnnx/tarea-login-django-semana18.git
 cd tarea-login-django-semana18
 python -m venv venv
@@ -19,6 +20,7 @@ venv\Scripts\activate
 pip install django
 python manage.py migrate
 python manage.py runserver
+```
 
 Luego abrir http://127.0.0.1:8000/
 
